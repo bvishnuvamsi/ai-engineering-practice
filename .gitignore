@@ -1,0 +1,21 @@
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
